@@ -1,0 +1,8 @@
+# Push Poetry-Website to GitHub
+# Run these ONE AT A TIME in Terminal (copy one line, paste, press Enter).
+
+cd "/Users/taralamantia/Documents/AI Bootcamp Project/Test Project"
+
+git branch -M main
+
+git push -u origin main
